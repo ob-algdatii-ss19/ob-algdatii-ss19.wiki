@@ -1,0 +1,1 @@
+* Minesweeper [Issue](https://github.com/ob-algdatii-ss19/leistungsnachweis-minesweeper/issues/1)

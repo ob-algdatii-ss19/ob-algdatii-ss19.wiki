@@ -1,2 +1,2 @@
 * Minesweeper [Issue](https://github.com/ob-algdatii-ss19/leistungsnachweis-minesweeper/issues/1)
-* Routenplaning (A*, Ameisenalgorithmus) [Issue](https://github.com/ob-algdatii-ss19/leistungsnachweis-algodat_routenplanung/issues/1)
+* Routenplanung (A*, Ameisenalgorithmus) [Issue](https://github.com/ob-algdatii-ss19/leistungsnachweis-algodat_routenplanung/issues/1)

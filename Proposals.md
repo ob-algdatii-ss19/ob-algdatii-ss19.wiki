@@ -4,3 +4,4 @@
 * Optimierung der Ampelschaltung [Issue](https://github.com/ob-algdatii-ss19/leistungsnachweis-ateam/issues/1) 
 * Labyrintherstellung [Issue](https://github.com/ob-algdatii-ss19/leistungsnachweis-smooth-operators/issues/1)
 * Masyu Solver [Issue](https://github.com/ob-algdatii-ss19/leistungsnachweis-foobar/issues/1)
+* Sudoku Ersteller & Löser [Issue](https://github.com/ob-algdatii-ss19/leistungsnachweis-sudo/issues/1)

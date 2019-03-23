@@ -6,3 +6,4 @@
 * Masyu Solver [Issue](https://github.com/ob-algdatii-ss19/leistungsnachweis-foobar/issues/1)
 * Sudoku Ersteller & Löser [Issue](https://github.com/ob-algdatii-ss19/leistungsnachweis-sudo/issues/1)
 * Labyrinthlösung [Issue](https://github.com/ob-algdatii-ss19/leistungsnachweis-maze-solver/issues/1)
+* Splay-Tree [Issue](https://github.com/ob-algdatii-ss19/leistungsnachweis-the-gophers/issues/1)

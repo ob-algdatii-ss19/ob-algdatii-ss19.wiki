@@ -12,4 +12,4 @@
 * Snake (AI & Map Generation) [Issue](https://github.com/ob-algdatii-ss19/leistungsnachweis-asiansneverdie/issues/1)
 * B+ Baum und File-System [Issue](https://github.com/ob-algdatii-ss19/leistungsnachweis-42/issues/2)
 * Selbststabilisierende Hashtabelle auf einem Skip+-Graphen [Issue](https://github.com/ob-algdatii-ss19/leistungsnachweis-follow_me_on_google/issues/1)
-* Rucksack Problem [Issu](https://github.com/ob-algdatii-ss19/leistungsnachweis-kobaes/issues/1)
+* Rucksack Problem [Issue](https://github.com/ob-algdatii-ss19/leistungsnachweis-kobaes/issues/1)

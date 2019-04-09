@@ -13,3 +13,5 @@
 * B+ Baum und File-System [Issue](https://github.com/ob-algdatii-ss19/leistungsnachweis-42/issues/2)
 * Selbststabilisierende Hashtabelle auf einem Skip+-Graphen [Issue](https://github.com/ob-algdatii-ss19/leistungsnachweis-follow_me_on_google/issues/1)
 * Rucksack Problem [Issue](https://github.com/ob-algdatii-ss19/leistungsnachweis-kobaes/issues/1)
+* Enigma Encoder und Decoder [Issue](https://github.com/ob-algdatii-ss19/leistungsnachweis-mdoerner/issues/1)
+* Conways Spiel des Lebens [Issue](https://github.com/ob-algdatii-ss19/leistungsnachweis-mdoerner/issues/2)

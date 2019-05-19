@@ -4,4 +4,4 @@
 
 20.05.19: [Benjamin Eder, Konstantin Schlosser](https://github.com/ob-algdatii-ss19/leistungsnachweis-sudo)
 
-21.05.19 [Lorenz Stortz, Patrick Lallinger] (https://github.com/ob-algdatii-ss19/leistungsnachweis-lallinger-stortz)
+21.05.19: [Lorenz Stortz, Patrick Lallinger](https://github.com/ob-algdatii-ss19/leistungsnachweis-lallinger-stortz)

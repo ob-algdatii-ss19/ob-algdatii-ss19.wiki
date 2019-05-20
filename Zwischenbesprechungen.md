@@ -6,7 +6,7 @@
 
 20.05.19: [Kai-Chun Hsieh](https://github.com/ob-algdatii-ss19/leistungsnachweis-42)
 
-20.05.19: [Gregory Neumann, Timo Klein, Dimitri Krivoj](https://github.com/ob-algdatii-ss19/leistungsnachweis-follow_me_on_google]
+20.05.19: [Gregory Neumann, Timo Klein, Dimitri Krivoj](https://github.com/ob-algdatii-ss19/leistungsnachweis-follow_me_on_google)
 
 21.05.19: [Lorenz Stortz, Patrick Lallinger](https://github.com/ob-algdatii-ss19/leistungsnachweis-lallinger-stortz)
 

@@ -3,3 +3,5 @@ Welcome to the ob-algdatii-ss19 wiki!
 **Team:** Routenplanung [Repository](https://github.com/ob-algdatii-ss19/leistungsnachweis-algodat_routenplanung.git) [Website](https://ob-algdatii-ss19.github.io/leistungsnachweis-algodat_routenplanung/)
 
 **Team:** Labyrintherstellung [Repository](https://github.com/ob-algdatii-ss19/leistungsnachweis-smooth-operators) [Website](https://ob-algdatii-ss19.github.io/leistungsnachweis-smooth-operators/)
+
+**Team:** `Sudoku` ([Repository](https://github.com/ob-algdatii-ss19/leistungsnachweis-sudo), [Website](https://ob-algdatii-ss19.github.io/leistungsnachweis-sudo/))

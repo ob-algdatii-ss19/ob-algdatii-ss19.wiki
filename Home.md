@@ -5,3 +5,5 @@ Welcome to the ob-algdatii-ss19 wiki!
 **Team:** Labyrintherstellung [Repository](https://github.com/ob-algdatii-ss19/leistungsnachweis-smooth-operators) [Website](https://ob-algdatii-ss19.github.io/leistungsnachweis-smooth-operators/)
 
 **Team:** `Sudoku` ([Repository](https://github.com/ob-algdatii-ss19/leistungsnachweis-sudo), [Website](https://ob-algdatii-ss19.github.io/leistungsnachweis-sudo/))
+
+**Team:** `Minesweeper` [Repo](https://github.com/ob-algdatii-ss19/leistungsnachweis-minesweeper), [Github-Pages](https://ob-algdatii-ss19.github.io/leistungsnachweis-minesweeper/)

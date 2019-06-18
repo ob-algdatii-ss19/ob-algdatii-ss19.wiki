@@ -7,3 +7,5 @@ Welcome to the ob-algdatii-ss19 wiki!
 **Team:** `Sudoku` ([Repository](https://github.com/ob-algdatii-ss19/leistungsnachweis-sudo), [Website](https://ob-algdatii-ss19.github.io/leistungsnachweis-sudo/))
 
 **Team:** `Minesweeper` [Repo](https://github.com/ob-algdatii-ss19/leistungsnachweis-minesweeper), [Github-Pages](https://ob-algdatii-ss19.github.io/leistungsnachweis-minesweeper/)
+
+**Team:** `Statische Textsuche` [Repo](https://github.com/ob-algdatii-ss19/leistungsnachweis-statischetextsuche), [Github-Pages](https://ob-algdatii-ss19.github.io/leistungsnachweis-statischetextsuche/pkg/github.com/ob-algdatii-ss19/leistungsnachweis-statischetextsuche/)

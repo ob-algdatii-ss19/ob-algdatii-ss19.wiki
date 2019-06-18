@@ -2,3 +2,4 @@
 - 24.06: [Eder, Schlosser](https://github.com/ob-algdatii-ss19/leistungsnachweis-sudo)
 - 24.06: [Menhart, Ritterhoff, Sieber](https://github.com/ob-algdatii-ss19/leistungsnachweis-minesweeper)
 - 24.06: [Friedrich, Obermaier, Thum, Sachmann](https://github.com/ob-algdatii-ss19/leistungsnachweis-smooth-operators)
+- 24.06: [Orendi, Ottensmeyer, Paripovic](https://github.com/ob-algdatii-ss19/leistungsnachweis-statischetextsuche)

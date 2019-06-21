@@ -9,3 +9,5 @@ Welcome to the ob-algdatii-ss19 wiki!
 **Team:** `Minesweeper` [Repo](https://github.com/ob-algdatii-ss19/leistungsnachweis-minesweeper), [Github-Pages](https://ob-algdatii-ss19.github.io/leistungsnachweis-minesweeper/)
 
 **Team:** `Statische Textsuche` [Repo](https://github.com/ob-algdatii-ss19/leistungsnachweis-statischetextsuche), [Github-Pages](https://ob-algdatii-ss19.github.io/leistungsnachweis-statischetextsuche/pkg/github.com/ob-algdatii-ss19/leistungsnachweis-statischetextsuche/)
+
+**Team:** `Visualisierung für Sortieralgorithmen` [Repo](https://github.com/ob-algdatii-ss19/leistungsnachweis-lallinger-stortz), [Github-Pages](https://ob-algdatii-ss19.github.io/leistungsnachweis-lallinger-stortz/)

@@ -13,3 +13,5 @@ Welcome to the ob-algdatii-ss19 wiki!
 **Team:** `Visualisierung für Sortieralgorithmen` [Repo](https://github.com/ob-algdatii-ss19/leistungsnachweis-lallinger-stortz), [Github-Pages](https://ob-algdatii-ss19.github.io/leistungsnachweis-lallinger-stortz/)
 
 **Team:** `Splay-Tree` [Repo](https://github.com/ob-algdatii-ss19/leistungsnachweis-the-gophers), [Github-Pages](https://ob-algdatii-ss19.github.io/leistungsnachweis-the-gophers/)
+
+**Team:** `Knapsack` [Repo](https://github.com/ob-algdatii-ss19/leistungsnachweis-kobaes), [Github-Pages](https://ob-algdatii-ss19.github.io/leistungsnachweis-kobaes/)

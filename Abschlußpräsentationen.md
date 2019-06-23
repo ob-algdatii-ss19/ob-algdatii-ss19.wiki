@@ -4,3 +4,4 @@
 - 24.06: [Friedrich, Obermaier, Thum, Sachmann](https://github.com/ob-algdatii-ss19/leistungsnachweis-smooth-operators)
 - 24.06: [Orendi, Ottensmeyer, Paripovic](https://github.com/ob-algdatii-ss19/leistungsnachweis-statischetextsuche)
 - 24.06: [Lallinger, Stortz](https://github.com/ob-algdatii-ss19/leistungsnachweis-lallinger-stortz)
+- 24.06: [Baumann, Karl, Moslehi](https://github.com/ob-algdatii-ss19/leistungsnachweis-kobaes)

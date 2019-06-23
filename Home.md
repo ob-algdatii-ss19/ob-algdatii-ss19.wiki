@@ -16,6 +16,6 @@ Welcome to the ob-algdatii-ss19 wiki!
 
 **Team:** `Knapsack` [Repo](https://github.com/ob-algdatii-ss19/leistungsnachweis-kobaes), [Github-Pages](https://ob-algdatii-ss19.github.io/leistungsnachweis-kobaes/)
 
-**Team:** `Snake` [Repo](https://github.com/ob-algdatii-ss19/leistungsnachweis-asiansneverdie), [Github-Pages](https://ob-algdatii-ss19.github.io/ob-algdatii-ss19.github.io/)
+**Team:** `Snake` [Repo](https://github.com/ob-algdatii-ss19/leistungsnachweis-asiansneverdie), [Github-Pages](https://ob-algdatii-ss19.github.io/leistungsnachweis-asiansneverdie/)
 
 **Team:** `ateam` [Repo](https://github.com/ob-algdatii-ss19/leistungsnachweis-ateam), [Github-Pages](https://ob-algdatii-ss19.github.io/leistungsnachweis-ateam/)
